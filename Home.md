@@ -1,3 +1,3 @@
-# Projects
+**Projects:**
 
-[[Task based concurrency in Swift]]
+* [[Task based concurrency in Swift]]
